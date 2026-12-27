@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="./assets/veynero.png" width="480" alt="Veynero — Product Designer" />
+
+**Product Designer at [Sandgram](https://github.com/gridz4218-commits/sandgram-desktop)**
+
 # Nikita · `@SneppiRus`
 
 **Custom Telegram clients · Networking & VPN tooling · Bots & automation**
