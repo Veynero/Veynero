@@ -4,7 +4,7 @@
 
 **Product Designer at [Sandgram](https://github.com/gridz4218-commits/sandgram-desktop)**
 
-# Nikita · `@SneppiRus`
+# Nikita · `@Veynero`
 
 **Custom Telegram clients · Networking & VPN tooling · Bots & automation**
 
@@ -25,16 +25,16 @@
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [**sandgram-desktop**](https://github.com/gridz4218-commits/sandgram-desktop) | Minimal monochrome Telegram Desktop fork with procedural sand particle effects, 1-click Saved Messages & Android-style chat list view | `C++` `Python` `PowerShell` |
-| [**AWG-Router**](https://github.com/SneppiRus/AWG-Router) | Web panel for AmneziaWG with cascade routing, per-client rules and RU/EN/ZH/FA interface | `Python` |
-| [**kaskad**](https://github.com/SneppiRus/kaskad) | Cascade routing setup for AWG / VLESS | `Shell` |
-| [**DnsConf**](https://github.com/SneppiRus/DnsConf) | DNS block & redirect configurator for Cloudflare / NextDNS | `Java` |
-| [**GiveMeBadge**](https://github.com/SneppiRus/GiveMeBadge) | Lightweight Discord bot for the Active Developer badge | `Python` |
+| [**AWG-Router**](https://github.com/Veynero/AWG-Router) | Web panel for AmneziaWG with cascade routing, per-client rules and RU/EN/ZH/FA interface | `Python` |
+| [**kaskad**](https://github.com/Veynero/kaskad) | Cascade routing setup for AWG / VLESS | `Shell` |
+| [**DnsConf**](https://github.com/Veynero/DnsConf) | DNS block & redirect configurator for Cloudflare / NextDNS | `Java` |
+| [**GiveMeBadge**](https://github.com/Veynero/GiveMeBadge) | Lightweight Discord bot for the Active Developer badge | `Python` |
 
 ---
 
 <div align="center">
 
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=SneppiRus&show_icons=true&hide_border=true&bg_color=0b0b0c&title_color=f4f4f6&text_color=a2a2a8&icon_color=f4f4f6&ring_color=f4f4f6" alt="GitHub Stats" />
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SneppiRus&layout=compact&hide_border=true&bg_color=0b0b0c&title_color=f4f4f6&text_color=a2a2a8" alt="Top Languages" />
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=Veynero&show_icons=true&hide_border=true&bg_color=0b0b0c&title_color=f4f4f6&text_color=a2a2a8&icon_color=f4f4f6&ring_color=f4f4f6" alt="GitHub Stats" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Veynero&layout=compact&hide_border=true&bg_color=0b0b0c&title_color=f4f4f6&text_color=a2a2a8" alt="Top Languages" />
 
 </div>
